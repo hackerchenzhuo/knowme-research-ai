@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-11-29
+
+- Describe Paper Radar 1.4.1, submitted to the Chrome Web Store on 29 November 2026 and published automatically after review; 1.4.0 is the public store version as of this date. On a technical report with a collective byline such as “Kimi Team”, authors whom the catalogue places at the byline’s institution count as identity-bound and at least at a senior author’s weight; namesakes placed elsewhere stay unscored.
+- Redraw the three score cards on the Radar pages on the 27 November 2026 snapshot with this rule: RRSI ranks 12th of 21,783 papers, GenMem 432nd–445th and Kimi K3, an institutional report with three members bound through its byline, 145th–150th. The cards no longer cite a figure number of the arXiv paper, whose versions do not include the rule.
+
 ## 2026-11-28
 
 - Describe Paper Radar 1.4.0, submitted to the Chrome Web Store on 28 November 2026 and published automatically after review; the public store version is 1.3.2 as of this date. Author credit adds the 2026 AMiner AI 2000 lists and, at the lowest level, high-output AI faculty of the sixty leading CSRankings departments (the CSRankings table is downloaded on the reader’s device and is not shipped); topic matching separates a paper’s own contribution from passing mentions; collaboration credit, shared by byline position over up to two rounds, enters the score only as a small capped share; credited authors are shaded in the byline.
