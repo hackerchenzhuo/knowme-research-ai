@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-12-01
+
+- Describe Paper Radar 1.4.1 as the latest version; the Chrome Web Store publishes new versions after review, and installed copies update automatically.
+- Version 4 of the KnowMe Paper Radar paper, resubmitted to arXiv on 30 November 2026 in place of the 28 November submission and scheduled for announcement on 1 December, describes the score as one system and includes the technical-report rule; the score cards on the Radar pages cite its Figure 17 again.
+
 ## 2026-11-29
 
 - Describe Paper Radar 1.4.1, submitted to the Chrome Web Store on 29 November 2026 and published automatically after review; 1.4.0 is the public store version as of this date. On a technical report with a collective byline such as “Kimi Team”, authors whom the catalogue places at the byline’s institution count as identity-bound and at least at a senior author’s weight; namesakes placed elsewhere stay unscored.
