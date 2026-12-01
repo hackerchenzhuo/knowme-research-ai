@@ -3,7 +3,7 @@
 ## 2026-12-01
 
 - Describe Paper Radar 1.4.1 as the latest version; the Chrome Web Store publishes new versions after review, and installed copies update automatically.
-- Version 4 of the KnowMe Paper Radar paper, resubmitted to arXiv on 30 November 2026 in place of the 28 November submission and scheduled for announcement on 1 December, describes the score as one system and includes the technical-report rule; the score cards on the Radar pages cite its Figure 17 again.
+- Version 4 of the KnowMe Paper Radar paper, which replaced the pending 28 November submission on arXiv, describes the score as one system and includes the technical-report rule; the score cards on the Radar pages cite its Figure 17 again.
 
 ## 2026-11-29
 
