@@ -1,5 +1,9 @@
 # Website updates
 
+## 2026-12-03 (Paper Radar 1.4.3)
+
+- Describe Paper Radar 1.4.3: closely related first-author papers within 30 days count as one reading choice (the credit lift and the score are shared by their number, up to three papers), only the earliest of them counts as collaboration-credit evidence, and topic exclusions accept the reader’s own keywords. Refresh the interface gallery, the workbench image and the README preview with the current build.
+
 ## 2026-12-02
 
 - Describe Paper Radar 1.4.2 as the latest version. A catalogue researcher on a paper that lists only other institutions is identified when two coauthors of their earlier verified papers are on the byline (a move, or an affiliation string the matcher cannot read); affiliation checks read numbered affiliation lines after the abstract and grouped addresses, and cover every paper on the current page; cards gain an arXiv abstract-page button and drop the Tier label from institution tags. The paper does not include the two-coauthor rule.

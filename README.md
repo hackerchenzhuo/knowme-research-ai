@@ -15,15 +15,15 @@
   <a href="./CLI.md"><img src="https://img.shields.io/badge/CLI-Guide-6C757D.svg" alt="Read the CLI guide"></a>
 </p>
 
-<a href="https://hackerchenzhuo.github.io/knowme-research-ai/en/radar/"><img src="./assets/radar-reading-english-1.3.1.gif" width="100%" alt="English reading preview of Paper Radar 1.3.1: scroll three cached public papers, open the score evidence to see how author credit weights topical relevance, and follow the public atlas to an original arXiv source."></a>
+<a href="https://hackerchenzhuo.github.io/knowme-research-ai/en/radar/"><img src="./assets/radar-reading-english-1.4.3.gif" width="100%" alt="English reading preview of Paper Radar 1.4.3: scroll cached public papers, open the score evidence to see how author credit weights topical relevance, and follow the public atlas to an original arXiv source."></a>
 
-An English-interface preview of Paper Radar 1.3.1, recorded from the local build with three public cached papers: scroll the subscription list, open the score evidence to see how author credit weights topical relevance, then follow *When Agents Slow Down* through the separate public atlas to its arXiv abstract. [Try the atlas](https://hackerchenzhuo.github.io/knowme-research-ai/en/#research-atlas)
+An English-interface preview of Paper Radar 1.4.3, recorded from the local build with four public cached papers: scroll the subscription list, open the score evidence to see how author credit weights topical relevance, then follow *When Agents Slow Down* through the separate public atlas to its arXiv abstract. [Try the atlas](https://hackerchenzhuo.github.io/knowme-research-ai/en/#research-atlas)
 
 ## <img src="./assets/radar-mark-method.svg" alt="" height="19"> How paper selection works
 
 A search for *agent memory* can turn up papers that mention memory in passing and papers that introduce a memory mechanism. Paper Radar starts with the topics you choose, their priorities, a date window and any terms you want to exclude. It ranks matching papers using their titles and abstracts, publication age, and available evidence about the authors’ earlier work and institutional affiliations.
 
-Version 1.4.2 weights topical relevance by author credit:
+Version 1.4.3 weights topical relevance by author credit:
 
 $$
 s = R \cdot M_a \cdot M_r \cdot F \cdot \Pi .
@@ -32,7 +32,7 @@ $$
 - $R$ is topical relevance: matched topics, model phrases and your personal author fit. A topic term counts fully in the title, the opening sentence or a stated contribution, three quarters as a single passing mention and not at all when negated.
 - $M_a = 1 + 1.25\,(1 - e^{-C/8})$ uses the credit $C$ of the strongest author whose name is bound to a person: by the paper’s own source record, by the author’s affiliation on the paper, by the catalogue placing the person at the institution a collective byline names, or by a shared coauthor with an earlier verified paper (two shared coauthors when the paper lists only other institutions, as after a move). Name-only matches are shown but earn no credit. A top author in a lead role gives $\times 1.99$, and the factor stays below $\times 2.25$. Catalogue credit comes from AMiner rankings, including the 2026 AI 2000 lists, and, at the lowest level, from high-output AI faculty of the sixty leading CSRankings departments; the CSRankings table is downloaded on your device and is not shipped with the extension. Collaboration credit counts only as a small capped share: on its own it gives at most $\times 1.21$.
 - $M_r = 1.25$ for institutional technical reports, a collective byline such as “Kimi Team” or a company-led team of at least thirty authors; these reports also fade more slowly. A collective byline lists the institution’s roster, so its bound members count at least at a senior author’s weight.
-- $F$ is freshness, and $\Pi$ holds the single-author and venue penalties.
+- $F$ is freshness, and $\Pi$ holds the single-author and venue penalties and the share of a first-author burst: when a first author posts closely related papers within 30 days, those papers count as one reading choice, so the score keeps $1/k$ (up to three papers) and only the earliest of them counts as collaboration-credit evidence.
 
 Collaboration credit passes from identity-bound researchers to their coauthors for up to two rounds and is shared among a joint paper’s other authors by byline position (1 for the first author, halving with each later position, ½ for the last author), so it can bring researchers outside the catalogue into view; the byline shades credited authors, deeper for more credit. In the paper’s pre-declared check on already-opened September–October 2026 papers, collaboration credit did no better than credit seeded from activity-matched random researchers, so it stays a capped design choice rather than a validated signal. Institution profiles for each research direction are shown beside the score rather than inside it. Versions up to 1.2.9, including the current CLI toolkit, instead add author fit, institution context and technical evidence to a base score.
 
@@ -51,7 +51,7 @@ Expand the score to inspect its supporting sources. Switching profiles reuses th
 
 <p><img src="./assets/radar-rrsi-en.png" width="88%" alt="Example Paper Radar card for RRSI showing the paper version, topic matches, and an expandable scoring section."></p>
 
-This earlier interface capture shows the paper’s first submission date, version, and evidence controls. [Browser guide](https://hackerchenzhuo.github.io/knowme-research-ai/en/radar/#guide)
+This interface capture shows the paper’s first submission date, version, and evidence controls. [Browser guide](https://hackerchenzhuo.github.io/knowme-research-ai/en/radar/#guide)
 
 </details>
 
