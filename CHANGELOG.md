@@ -1,5 +1,9 @@
 # Website updates
 
+## 2026-12-02
+
+- Describe Paper Radar 1.4.2 as the latest version. A catalogue researcher on a paper that lists only other institutions is identified when two coauthors of their earlier verified papers are on the byline (a move, or an affiliation string the matcher cannot read); affiliation checks read numbered affiliation lines after the abstract and grouped addresses, and cover every paper on the current page; cards gain an arXiv abstract-page button and drop the Tier label from institution tags. The paper does not include the two-coauthor rule.
+
 ## 2026-12-01
 
 - Describe Paper Radar 1.4.1 as the latest version; the Chrome Web Store publishes new versions after review, and installed copies update automatically.

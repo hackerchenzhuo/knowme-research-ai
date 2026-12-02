@@ -23,14 +23,14 @@ An English-interface preview of Paper Radar 1.3.1, recorded from the local build
 
 A search for *agent memory* can turn up papers that mention memory in passing and papers that introduce a memory mechanism. Paper Radar starts with the topics you choose, their priorities, a date window and any terms you want to exclude. It ranks matching papers using their titles and abstracts, publication age, and available evidence about the authors’ earlier work and institutional affiliations.
 
-Version 1.4.1 weights topical relevance by author credit:
+Version 1.4.2 weights topical relevance by author credit:
 
 $$
 s = R \cdot M_a \cdot M_r \cdot F \cdot \Pi .
 $$
 
 - $R$ is topical relevance: matched topics, model phrases and your personal author fit. A topic term counts fully in the title, the opening sentence or a stated contribution, three quarters as a single passing mention and not at all when negated.
-- $M_a = 1 + 1.25\,(1 - e^{-C/8})$ uses the credit $C$ of the strongest author whose name is bound to a person: by the paper’s own source record, by the author’s affiliation on the paper, by the catalogue placing the person at the institution a collective byline names, or by a shared coauthor with an earlier verified paper. Name-only matches are shown but earn no credit. A top author in a lead role gives $\times 1.99$, and the factor stays below $\times 2.25$. Catalogue credit comes from AMiner rankings, including the 2026 AI 2000 lists, and, at the lowest level, from high-output AI faculty of the sixty leading CSRankings departments; the CSRankings table is downloaded on your device and is not shipped with the extension. Collaboration credit counts only as a small capped share: on its own it gives at most $\times 1.21$.
+- $M_a = 1 + 1.25\,(1 - e^{-C/8})$ uses the credit $C$ of the strongest author whose name is bound to a person: by the paper’s own source record, by the author’s affiliation on the paper, by the catalogue placing the person at the institution a collective byline names, or by a shared coauthor with an earlier verified paper (two shared coauthors when the paper lists only other institutions, as after a move). Name-only matches are shown but earn no credit. A top author in a lead role gives $\times 1.99$, and the factor stays below $\times 2.25$. Catalogue credit comes from AMiner rankings, including the 2026 AI 2000 lists, and, at the lowest level, from high-output AI faculty of the sixty leading CSRankings departments; the CSRankings table is downloaded on your device and is not shipped with the extension. Collaboration credit counts only as a small capped share: on its own it gives at most $\times 1.21$.
 - $M_r = 1.25$ for institutional technical reports, a collective byline such as “Kimi Team” or a company-led team of at least thirty authors; these reports also fade more slowly. A collective byline lists the institution’s roster, so its bound members count at least at a senior author’s weight.
 - $F$ is freshness, and $\Pi$ holds the single-author and venue penalties.
 
