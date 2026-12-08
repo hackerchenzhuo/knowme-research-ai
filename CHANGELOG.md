@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-12-08 (Paper Radar 1.4.6 submitted for review)
+
+- Improved related-submission detection and first-submission aging.
+- Added institute icons and corrected small or mismatched marks.
+
 ## 2026-12-08 (Paper Radar 1.4.5 submitted for review)
 
 - The institution list shows a default score when topic evidence is limited.

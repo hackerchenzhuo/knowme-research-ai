@@ -46,12 +46,12 @@ Expand the score to inspect its supporting sources. Switching profiles reuses th
 2. Choose a date window and refresh from arXiv. Open a result’s score breakdown to inspect the matching evidence.
 3. Save a paper or switch profiles and search the cache again. Duplicate versions are grouped under the same paper identifier.
 
-### Recent update · 1.4.5
+### Recent update · 1.4.6
 
-- The institution list shows a default score when topic evidence is limited.
-- Added more research institutions and improved name matching.
+- Improved related-submission detection and first-submission aging.
+- Added institute icons and corrected small or mismatched marks.
 
-Version 1.4.5 was submitted for review on December 8. See the Chrome Web Store for the version available to install.
+Version 1.4.6 was submitted for review on December 8. See the Chrome Web Store for the version available to install.
 
 <details>
 <summary>View an example paper card</summary>

@@ -36,12 +36,12 @@
 
 ## 更新
 
-**知我论文雷达 1.4.5**
+**知我论文雷达 1.4.6**
 
-- 机构列表在方向证据不足时显示默认分。
-- 扩充机构目录，改进机构名称匹配。
+- 改善相近投稿识别，版本更新按首发日期计算时效。
+- 补齐机构图标，修复过小和误用的标志。
 
-1.4.5 已于 12 月 8 日提交审核，可安装版本以 Chrome 商店为准。
+1.4.6 已于 12 月 8 日提交审核，可安装版本以 Chrome 商店为准。
 
 [更新记录](./CHANGELOG.md) · [论文雷达隐私](https://hackerchenzhuo.github.io/knowme-research-ai/radar-privacy.html) · [AI 翻译隐私](https://hackerchenzhuo.github.io/knowme-research-ai/privacy.html)
 
