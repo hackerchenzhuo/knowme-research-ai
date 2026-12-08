@@ -23,7 +23,7 @@ An English-interface preview of Paper Radar 1.4.3, recorded from the local build
 
 A search for *agent memory* can turn up papers that mention memory in passing and papers that introduce a memory mechanism. Paper Radar starts with the topics you choose, their priorities, a date window and any terms you want to exclude. It ranks matching papers using their titles and abstracts, publication age, and available evidence about the authors’ earlier work and institutional affiliations.
 
-Version 1.4.3 weights topical relevance by author credit:
+The extension weights topical relevance by author credit:
 
 $$
 s = R \cdot M_a \cdot M_r \cdot F \cdot \Pi .
@@ -45,6 +45,13 @@ Expand the score to inspect its supporting sources. Switching profiles reuses th
 1. [Install Paper Radar](https://chromewebstore.google.com/detail/aneomkhamcijmfmeeegocbknklflilof?hl=en) and select a few topics or enter your own search terms.
 2. Choose a date window and refresh from arXiv. Open a result’s score breakdown to inspect the matching evidence.
 3. Save a paper or switch profiles and search the cache again. Duplicate versions are grouped under the same paper identifier.
+
+### Recent update · 1.4.5
+
+- The institution list shows a default score when topic evidence is limited.
+- Added more research institutions and improved name matching.
+
+Version 1.4.5 was submitted for review on December 8. See the Chrome Web Store for the version available to install.
 
 <details>
 <summary>View an example paper card</summary>

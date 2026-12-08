@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-12-08 (Paper Radar 1.4.5 submitted for review)
+
+- The institution list shows a default score when topic evidence is limited.
+- Added more research institutions and improved name matching.
+
 ## 2026-12-03 (Paper Radar 1.4.3)
 
 - Describe Paper Radar 1.4.3: closely related first-author papers within 30 days count as one reading choice (the credit lift and the score are shared by their number, up to three papers), only the earliest of them counts as collaboration-credit evidence, and topic exclusions accept the reader’s own keywords. Refresh the interface gallery, the workbench image and the README preview with the current build.
