@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-12-10 (Paper Radar 1.4.7 submitted for review)
+
+- Improved looped-model and efficiency recognition for ranking.
+- Improved author affiliations and background checks in search results.
+
 ## 2026-12-08 (Paper Radar 1.4.6 submitted for review)
 
 - Improved related-submission detection and first-submission aging.
