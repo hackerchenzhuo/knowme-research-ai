@@ -1,5 +1,9 @@
 # Website updates
 
+## 2026-12-11 (Paper Radar 1.4.9 submitted for review)
+
+- Fixes singular keyword matching for plural titles and restores missing subscription papers.
+
 ## 2026-12-10 (Paper Radar 1.4.8 submitted for review)
 
 - Recognizes verified industrial researchers and their historical affiliations.
