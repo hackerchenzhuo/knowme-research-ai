@@ -36,11 +36,11 @@
 
 ## 更新
 
-**知我论文雷达 1.4.9**
+**知我论文雷达 1.4.10**
 
-- 修复自定义关键词单复数匹配，补回遗漏的订阅论文。
+- 自定义关键词自动兼容常见英语单复数，减少漏检。
 
-1.4.9 已于 12 月 11 日提交审核，可安装版本以 Chrome 商店为准。
+1.4.10 已于 12 月 11 日提交审核，可安装版本以 Chrome 商店为准。
 
 [更新记录](./CHANGELOG.md) · [论文雷达隐私](https://hackerchenzhuo.github.io/knowme-research-ai/radar-privacy.html) · [AI 翻译隐私](https://hackerchenzhuo.github.io/knowme-research-ai/privacy.html)
 

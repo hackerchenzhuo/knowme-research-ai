@@ -1,5 +1,9 @@
 # Website updates
 
+## 2026-12-11 (Paper Radar 1.4.10 submitted for review)
+
+- Custom keywords automatically recognize common singular and plural forms to reduce missed papers.
+
 ## 2026-12-11 (Paper Radar 1.4.9 submitted for review)
 
 - Fixes singular keyword matching for plural titles and restores missing subscription papers.

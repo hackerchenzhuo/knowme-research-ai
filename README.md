@@ -46,11 +46,11 @@ Expand the score to inspect its supporting sources. Switching profiles reuses th
 2. Choose a date window and refresh from arXiv. Open a result’s score breakdown to inspect the matching evidence.
 3. Save a paper or switch profiles and search the cache again. Duplicate versions are grouped under the same paper identifier.
 
-### Recent update · 1.4.9
+### Recent update · 1.4.10
 
-- Fixes singular keyword matching for plural titles and restores missing subscription papers.
+- Custom keywords automatically recognize common singular and plural forms to reduce missed papers.
 
-Version 1.4.9 was submitted for review on December 11. See the Chrome Web Store for the version available to install.
+Version 1.4.10 was submitted for review on December 11. See the Chrome Web Store for the version available to install.
 
 <details>
 <summary>View an example paper card</summary>
