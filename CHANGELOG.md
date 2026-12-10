@@ -1,5 +1,10 @@
 # Website updates
 
+## 2026-12-10 (Paper Radar 1.4.8 submitted for review)
+
+- Recognizes verified industrial researchers and their historical affiliations.
+- Fixes cooldown notices and clearly labels incomplete search results.
+
 ## 2026-12-10 (Paper Radar 1.4.7 submitted for review)
 
 - Improved looped-model and efficiency recognition for ranking.

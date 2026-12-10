@@ -46,12 +46,12 @@ Expand the score to inspect its supporting sources. Switching profiles reuses th
 2. Choose a date window and refresh from arXiv. Open a result’s score breakdown to inspect the matching evidence.
 3. Save a paper or switch profiles and search the cache again. Duplicate versions are grouped under the same paper identifier.
 
-### Recent update · 1.4.7
+### Recent update · 1.4.8
 
-- Improved looped-model and efficiency recognition for ranking.
-- Improved author affiliations and background checks in search results.
+- Recognizes verified industrial researchers and their historical affiliations.
+- Fixes cooldown notices and clearly labels incomplete search results.
 
-Version 1.4.7 was submitted for review on December 10. See the Chrome Web Store for the version available to install.
+Version 1.4.8 was submitted for review on December 10. See the Chrome Web Store for the version available to install.
 
 <details>
 <summary>View an example paper card</summary>

@@ -36,12 +36,12 @@
 
 ## 更新
 
-**知我论文雷达 1.4.7**
+**知我论文雷达 1.4.8**
 
-- 改善循环大模型与效率主题识别，修正排序偏差。
-- 补齐搜索结果的机构核验，改善作者机构识别。
+- 补充工业界作者识别，完善历史机构匹配。
+- 修复联网冷却提示，明确标注请求未完成的部分结果。
 
-1.4.7 已于 12 月 10 日提交审核，可安装版本以 Chrome 商店为准。
+1.4.8 已于 12 月 10 日提交审核，可安装版本以 Chrome 商店为准。
 
 [更新记录](./CHANGELOG.md) · [论文雷达隐私](https://hackerchenzhuo.github.io/knowme-research-ai/radar-privacy.html) · [AI 翻译隐私](https://hackerchenzhuo.github.io/knowme-research-ai/privacy.html)
 
